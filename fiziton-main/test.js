@@ -30,8 +30,8 @@ const tests = {
   'force-from-work':          { in: { a: 50, s: 5 },           expected: 10,       tol: 0.01 },
   'path-from-work':           { in: { a: 50, f: 10 },          expected: 5,        tol: 0.01 },
   'power-work-time':          { in: { a: 100, t: 10 },         expected: 10,       tol: 0.01 },
-  'work-from-power':          { in: { n: 10, t: 10 },          expected: 100,      tol: 0.01 },
-  'time-from-power':          { in: { a: 100, n: 10 },         expected: 10,       tol: 0.01 },
+  'work-from-power':          { in: { p: 10, t: 10 },          expected: 100,      tol: 0.01 },
+  'time-from-power':          { in: { a: 100, p: 10 },         expected: 10,       tol: 0.01 },
 
   // ЭНЕРГИЯ
   'kinetic-energy':           { in: { m: 2, v: 10 },           expected: 100,      tol: 0.01 },
@@ -68,7 +68,7 @@ const tests = {
   'speed-from-impulse':       { in: { p: 20, m: 2 },           expected: 10,       tol: 0.01 },
 
   // СИЛЫ
-  'friction-force':           { in: { mu: 0.3, n: 100 },       expected: 30,       tol: 0.01 },
+  'friction-force':           { in: { mu: 0.3, nN: 100 },       expected: 30,       tol: 0.01 },
   'hooke-law':                { in: { k: 100, x: 0.1 },        expected: 10,       tol: 0.01 },
   'stiffness':                { in: { f: 10, x: 0.1 },         expected: 100,      tol: 0.01 },
 
@@ -128,8 +128,8 @@ const tests = {
 
   // МОЩНОСТЬ, ВРАЩЕНИЕ
   'power-force-speed':        { in: { f: 100, v: 5 },           expected: 500,   tol: 0.01 },
-  'force-from-power-speed':   { in: { n: 500, v: 5 },           expected: 100,   tol: 0.01 },
-  'speed-from-power-force':   { in: { n: 500, f: 100 },         expected: 5,     tol: 0.01 },
+  'force-from-power-speed':   { in: { p: 500, v: 5 },           expected: 100,   tol: 0.01 },
+  'speed-from-power-force':   { in: { p: 500, f: 100 },         expected: 5,     tol: 0.01 },
   'torque':                   { in: { f: 10, r: 2 },            expected: 20,    tol: 0.01 },
   'moment-of-inertia':        { in: { m: 5, r: 2 },             expected: 20,    tol: 0.01 },
   'rotational-kinetic':       { in: { i: 2, w: 10 },            expected: 100,   tol: 0.01 },

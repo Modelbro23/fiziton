@@ -383,7 +383,10 @@ function renderTopic(containerId, topicId) {
   }
 
   const explanationHtml = (topic.explanation || []).map(p => `<p>${p}</p>`).join('');
-  const videoHtml = topic.video ? `<div class="video-wrap"><iframe src="${topic.video}" frameborder="0" allow="clipboard-write; autoplay" allowFullScreen></iframe></div>` : '<p style="color: var(--muted);">Видео пока нет</p>';
+  // Multiple videos: render all videos from the videos array, or show "no video" message
+  const videoHtml = topic.videos && topic.videos.length > 0
+    ? topic.videos.map(video => `<div class="video-wrap"><iframe src="${video}" frameborder="0" allow="clipboard-write; autoplay" allowFullScreen></iframe></div>`).join('')
+    : '<p style="color: var(--muted);">Видео пока нет</p>';
 
   const tasksHtml = topic.tasks.map((task, i) => {
     const paintId = `paint-${topic.id}-${i}`;

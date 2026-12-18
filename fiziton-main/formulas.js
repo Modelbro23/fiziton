@@ -189,10 +189,10 @@ const formulas = [
     title: 'Работа через мощность',
     formula: 'A = N · t',
     inputs: [
-      { key: 'n', label: 'Мощность N', unit: 'Вт' },
+      { key: 'p', label: 'Мощность N', unit: 'Вт' },
       { key: 't', label: 'Время t', unit: 'с' }
     ],
-    calc: (x) => x.n * x.t,
+    calc: (x) => x.p * x.t,
     resultLabel: 'A',
     resultUnit: 'Дж'
   },
@@ -205,9 +205,9 @@ const formulas = [
     formula: 't = A / N',
     inputs: [
       { key: 'a', label: 'Работа A', unit: 'Дж' },
-      { key: 'n', label: 'Мощность N', unit: 'Вт' }
+      { key: 'p', label: 'Мощность N', unit: 'Вт' }
     ],
-    calc: (x) => x.a / x.n,
+    calc: (x) => x.a / x.p,
     resultLabel: 't',
     resultUnit: 'с'
   },
@@ -559,9 +559,9 @@ const formulas = [
     formula: 'Fтр = μ·N',
     inputs: [
       { key: 'mu', label: 'Коэффициент трения μ', unit: '' },
-      { key: 'n', label: 'Сила реакции N', unit: 'Н' }
+      { key: 'nN', label: 'Сила реакции N', unit: 'Н' }
     ],
-    calc: (x) => x.mu * x.n,
+    calc: (x) => x.mu * x.nN,
     resultLabel: 'Fтр',
     resultUnit: 'Н'
   },
@@ -1180,10 +1180,10 @@ const formulas = [
     title: 'Сила через мощность и скорость',
     formula: 'F = N / v',
     inputs: [
-      { key: 'n', label: 'Мощность N', unit: 'Вт' },
+      { key: 'p', label: 'Мощность N', unit: 'Вт' },
       { key: 'v', label: 'Скорость v', unit: 'м/с' }
     ],
-    calc: (x) => x.n / x.v,
+    calc: (x) => x.p / x.v,
     resultLabel: 'F',
     resultUnit: 'Н'
   },
@@ -1195,10 +1195,10 @@ const formulas = [
     title: 'Скорость через мощность и силу',
     formula: 'v = N / F',
     inputs: [
-      { key: 'n', label: 'Мощность N', unit: 'Вт' },
+      { key: 'p', label: 'Мощность N', unit: 'Вт' },
       { key: 'f', label: 'Сила F', unit: 'Н' }
     ],
-    calc: (x) => x.n / x.f,
+    calc: (x) => x.p / x.f,
     resultLabel: 'v',
     resultUnit: 'м/с'
   },
